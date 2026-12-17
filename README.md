@@ -1,8 +1,8 @@
 # Perfect Iced Matcha Latte in Grams
 
-![License](https://img.shields.io/github/license/kampungamanah/matcha-b24)
-![Last commit](https://img.shields.io/github/last-commit/kampungamanah/matcha-b24)
-![Repo size](https://img.shields.io/github/repo-size/kampungamanah/matcha-b24)
+[![make.fun](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/kampungamanah/matcha-b24/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/kampungamanah/matcha-b24/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
 A single-serving iced matcha latte written entirely in grams, built for a
 350 g glass and for a home kitchen scale rather than spoons and guesswork.
